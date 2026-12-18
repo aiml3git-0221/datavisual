@@ -5,7 +5,7 @@ import pandas as pd
 st.title("Zomato Dataset Explorer")
 
 # Load dataset
-df = pd.read_csv("zomato.csv")
+df = pd.read_csv("zomato.csv", encoding="latin-1")
 
 st.write("Select what you want to explore:")
 
